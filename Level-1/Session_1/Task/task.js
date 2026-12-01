@@ -10,6 +10,7 @@
 // 1️⃣ Values & Variables
 // ==========================================
 
+type ItemId : (Number|String)
 
 
 
